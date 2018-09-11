@@ -1,4 +1,4 @@
-# Debugging in GHCi
+# Debugging using GHCi
 
 To set a breakpoint
 
