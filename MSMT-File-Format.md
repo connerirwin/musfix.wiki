@@ -149,7 +149,7 @@ A horn constraint contains a logical implication that you wish to verify. Any nu
 
 `(constraint (forall (variables) (=> expression expression)))`
 
-[Example:](https://github.com/connerirwin/musfix/test/sample/gfp00.msmt)
+[Example:](https://github.com/connerirwin/musfix/tree/master/test/sample/gfp00.msmt)
 
 ```lisp
 (qualif Pos ((v Int)) (<= 0 v))
@@ -164,6 +164,6 @@ A horn constraint contains a logical implication that you wish to verify. Any nu
 
 ## Example Files
 
-[Sorts, Functions, Qualifiers](https://github.com/connerirwin/musfix/test/sample/nadia.msmt)
+[Sorts, Functions, Qualifiers](https://github.com/connerirwin/musfix/tree/master/test/sample/nadia.msmt)
 
-[Distinct Constants](https://github.com/connerirwin/musfix/test/pos/lit00.msmt)
+[Distinct Constants](https://github.com/connerirwin/musfix/tree/master/test/pos/lit00.msmt)
