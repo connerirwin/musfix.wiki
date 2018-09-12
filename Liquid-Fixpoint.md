@@ -1,4 +1,4 @@
-Check out the sister repo to this project [here](https://github.com/connerirwin/liquid-fixpoint/tree/musfix-export)
+Check out the sister repo to this project [here](https://github.com/connerirwin/liquid-fixpoint/tree/musfix-export).
 
 # Exporting Tests
 
