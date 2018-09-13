@@ -25,6 +25,10 @@ This module contains all of the lisp parsing rules for the .msmt file format.
 
 This module resolve the sorts of Formulas and creates the qualifier map.
 
+### [src/Language/SMT/Solve.hs](https://github.com/connerirwin/musfix/tree/master/src/Language/SMT/Solve.hs)
+
+This is the entry point to the fixpoint solver.
+
 ## [src/Language/Synquid/](https://github.com/connerirwin/musfix/tree/master/src/Language/Synquid/)
 
 This contains all of the files that actually compose the fixpoint solver. For the most part, these files are identical to their corresponding files in the master branch of the [Synquid repository](https://bitbucket.org/nadiapolikarpova/synquid). The exception to this are the map literals, which were ported from the Synquid security branch.
