@@ -29,6 +29,10 @@ This module resolve the sorts of Formulas and creates the qualifier map.
 
 This is the entry point to the fixpoint solver.
 
+### [src/Language/SMT/Syntax.hs](https://github.com/connerirwin/musfix/tree/master/src/Language/SMT/Syntax.hs)
+
+This contains declarations of the main data types all gathered into one convenient place.
+
 ## [src/Language/Synquid/](https://github.com/connerirwin/musfix/tree/master/src/Language/Synquid/)
 
 This contains all of the files that actually compose the fixpoint solver. For the most part, these files are identical to their corresponding files in the master branch of the [Synquid repository](https://bitbucket.org/nadiapolikarpova/synquid). The exception to this are the map literals, which were ported from the Synquid security branch.
