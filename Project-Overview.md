@@ -13,7 +13,13 @@ This module contains `main :: IO ()` and serves as the program entry. It parses 
 
 This directory contains the files necessary for reading in .msmt files and then calling the fixpoint solver.
 
-## [src/Language/SMT/MultiKeyMap.hs](https://github.com/connerirwin/musfix/tree/master/src/Language/SMT/MultiKeyMap.hs)
+### [src/Language/SMT/MultiKeyMap.hs](https://github.com/connerirwin/musfix/tree/master/src/Language/SMT/MultiKeyMap.hs)
+
+This is a custom data structure that functions like a map, but allows multiple keys to reference the same value. It doesn't contain all of the methods defined in [Data-Map-Lazy](http://hackage.haskell.org/package/containers-0.6.0.1/docs/Data-Map-Lazy.html), so probably shouldn't be released as a stand-alone package. It is used for handling the resolution of polymorphic types in the resolver.
+
+## [src/Language/SMT/Parser.hs](https://github.com/connerirwin/musfix/tree/master/src/Language/SMT/Parser.hs]
+
+This module contains all of the lisp parsing rules for the .msmt file format.
 
 ## [src/Language/Synquid/](https://github.com/connerirwin/musfix/tree/master/src/Language/Synquid/)
 
