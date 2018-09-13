@@ -39,3 +39,8 @@ This contains all of the files that actually compose the fixpoint solver. For th
 
 # [test/](https://github.com/connerirwin/musfix/tree/master/test/)
 
+This contains various subdirectories containing translations of the tests for liquid fixpoint, mirroring the directory setup in liquid-fixpoint. For more details, checkout the [wiki](wiki/Liquid-Fixpoint)
+
+### [test/MusfixTests.hs](https://github.com/connerirwin/musfix/tree/master/test/MusfixTests.hs)
+
+This file is the testing harness for musfix.
