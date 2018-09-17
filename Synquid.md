@@ -33,7 +33,7 @@ python run_tests.py
 
 ## Command Line options
 
-Usage
+Usage:
 
 ```
 run_tests.py [-h] [--synquid SYNQUID] [--unit] [--check] [--synt]
@@ -53,3 +53,5 @@ Available options:
                         which synthesis tests to run
   --demo                run demo tests
 ```
+
+To regenerate the oracle files (golden testing), simply delete them and they will be regenerated next run.
