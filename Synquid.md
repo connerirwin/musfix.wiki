@@ -1,3 +1,7 @@
+# Merging Synquid to use musfix
+
+https://bitbucket.org/nadiapolikarpova/synquid/src/musfix-import/
+
 # Running Synquid Tests
 
 ## Setup
