@@ -10,4 +10,6 @@ For additional project details, check out [the README](https://github.com/conner
 
 [Project Overview](wiki/Project-Overview)
 
+[Synquid](wiki/Synquid)
+
 [Wishlist (topics for future research)](wiki/Wishlist)
